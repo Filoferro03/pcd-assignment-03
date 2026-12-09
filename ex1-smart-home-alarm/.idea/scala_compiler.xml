@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="ex1-smart-home-alarm,ex1-smart-home-alarm.main,ex1-smart-home-alarm.test,ex1-smart-home-alarm_2894,ex1-smart-home-alarm_2894.main,ex1-smart-home-alarm_2894.test" />
+  </component>
+</project>

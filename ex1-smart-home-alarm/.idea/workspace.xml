@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f6cc006e-e463-4d80-a2d5-5c6f923a3419" name="Changes" comment="Added test with Junit for all the possible situations">
+      <change afterPath="$PROJECT_DIR$/build.sbt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/Main.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/actors/AlarmControlUnit.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/actors/KeypadActor.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/actors/SensorActor.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/actors/SirenActor.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/actors/SmartHomeSystem.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/gui/AlarmGui.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/model/SensorType.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/scala/pcd/ass03/ex1/model/Zone.scala" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/scala/pcd/ass03/ex1/AlarmControlUnitSpec.scala" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/jarRepositories.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/actors/AlarmControlUnit.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/actors/KeypadActor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/actors/SensorActor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/actors/SirenActor.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/actors/SmartHomeSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/model/SensorType.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/pcd/ass03/ex1/model/Zone.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/logback.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/pcd/ass03/ex1/AlarmControlUnitTest.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="SBT">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="ex1-smart-home-alarm" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="ex1-smart-home-alarm" type="f1a62948:ProjectNode" />
+                <item name="sbt tasks" type="d9357504:SbtViewContributor$SbtTasksGroupNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Filoferro03&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Filoferro03/pcd-assignment03.git&quot;,
+    &quot;accountId&quot;: &quot;9212a864-d5ed-4f1f-8ef1-39cc74a20d20&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000098602604999" />
+      <entry key="S5" value="1.025353928838431" />
+      <entry key="S10" value="1.3541160592784256" />
+      <entry key="S30" value="3.216925732749048" />
+      <entry key="S60" value="5.788509208273045" />
+      <entry key="M2" value="10.859073799558896" />
+      <entry key="M5" value="23.82568583464054" />
+      <entry key="M10" value="36.9806273336407" />
+      <entry key="M15" value="44.33615042393" />
+      <entry key="M30" value="55.80932615641888" />
+      <entry key="H1" value="66.29031608749008" />
+      <entry key="H2" value="74.65207015962996" />
+      <entry key="H4" value="80.1907140087236" />
+      <entry key="D1" value="85.76195622475913" />
+      <entry key="W1" value="86.82038831510323" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="2.2082212518857846E-92" />
+      <entry key="S5" value="2.175790289024236E-37" />
+      <entry key="S10" value="4.664536728362591E-19" />
+      <entry key="S30" value="7.755611560358793E-7" />
+      <entry key="S60" value="8.855031172155331E-4" />
+      <entry key="M2" value="0.03187954468312512" />
+      <entry key="M5" value="0.33143527063939227" />
+      <entry key="M10" value="0.7890535776550699" />
+      <entry key="M15" value="1.0679753968485992" />
+      <entry key="M30" value="1.4560578435824154" />
+      <entry key="H1" value="1.7048941187707158" />
+      <entry key="H2" value="1.8461280128344404" />
+      <entry key="H4" value="1.9214116540621384" />
+      <entry key="D1" value="1.986666003458952" />
+      <entry key="W1" value="1.9980892792207745" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="8.641064461722549E-11" />
+      <entry key="MS500" value="0.009712106788312028" />
+      <entry key="S2" value="0.3139358723975112" />
+      <entry key="S5" value="0.6537975651028792" />
+      <entry key="S10" value="1.142897984097496" />
+      <entry key="S30" value="3.134401657875954" />
+      <entry key="S60" value="5.744820223461968" />
+      <entry key="M2" value="10.866270008930677" />
+      <entry key="M5" value="24.13847606493185" />
+      <entry key="M10" value="37.75105224243451" />
+      <entry key="M15" value="45.387387711944555" />
+      <entry key="M30" value="57.25377916431509" />
+      <entry key="H1" value="67.98830364703174" />
+      <entry key="H2" value="76.4944181538791" />
+      <entry key="H4" value="82.11014622649334" />
+      <entry key="D1" value="87.74827915417302" />
+      <entry key="W1" value="88.81842825078404" />
+    </decayedShown>
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MbhtLi18rP3mymlliuQ4LtXdo1" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Application.Main.executor": "Run",
+    "Application.pcd.ass03.ex1.gui.runSmartHomeAlarmGui.executor": "Run",
+    "Application.runSmartHomeAlarm.executor": "Run",
+    "Application.runSmartHomeAlarmGui.executor": "Run",
+    "Maven.ex1-smart-home-alarm [compile].executor": "Run",
+    "Maven.ex1-smart-home-alarm [test].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/filip/Desktop/Magistrale/Programmazione Concorrente e Distribuita/pcd-assignment-03/ex1-smart-home-alarm/build.sbt",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2954023"
+  }
+}]]></component>
+  <component name="RunManager" selected="Application.pcd.ass03.ex1.gui.runSmartHomeAlarmGui">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pcd.ass03.ex1.Main" />
+      <module name="ex1-smart-home-alarm" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pcd.ass03.ex1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="pcd.ass03.ex1.gui.runSmartHomeAlarmGui" type="Application" factoryName="Application" temporary="true">
+      <option name="MAIN_CLASS_NAME" value="pcd.ass03.ex1.gui.runSmartHomeAlarmGui" />
+      <module name="ex1-smart-home-alarm.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pcd.ass03.ex1.gui.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="runSmartHomeAlarm" type="Application" factoryName="Application" temporary="true">
+      <option name="MAIN_CLASS_NAME" value="pcd.ass03.ex1.runSmartHomeAlarm" />
+      <module name="ex1-smart-home-alarm.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pcd.ass03.ex1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="runSmartHomeAlarmGui" type="Application" factoryName="Application" temporary="true">
+      <option name="MAIN_CLASS_NAME" value="pcd.ass03.ex1.runSmartHomeAlarmGui" />
+      <module name="ex1-smart-home-alarm.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pcd.ass03.ex1.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.pcd.ass03.ex1.gui.runSmartHomeAlarmGui" />
+        <item itemvalue="Application.runSmartHomeAlarmGui" />
+        <item itemvalue="Application.runSmartHomeAlarm" />
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f6cc006e-e463-4d80-a2d5-5c6f923a3419" name="Changes" comment="" />
+      <created>1795625388201</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795625388201</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Setup ex01">
+      <option name="closed" value="true" />
+      <created>1795625876315</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795625876315</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Added enum file for model concepts">
+      <option name="closed" value="true" />
+      <created>1795625905428</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1795625905428</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Implemented actor for siren">
+      <option name="closed" value="true" />
+      <created>1795630480256</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1795630480256</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Added AlarmControlUnit to ccordinate actors">
+      <option name="closed" value="true" />
+      <created>1796305735822</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796305735822</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Implemented actors for keypad and sensors">
+      <option name="closed" value="true" />
+      <created>1796306178999</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796306178999</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Implemented SmartHomeSystem to create and coordinate all the other actors">
+      <option name="closed" value="true" />
+      <created>1796378427185</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796378427185</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Created Main">
+      <option name="closed" value="true" />
+      <created>1796378440711</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796378440711</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Added test with Junit for all the possible situations">
+      <option name="closed" value="true" />
+      <created>1796378827469</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796378827469</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Setup ex01" />
+    <MESSAGE value="Added enum file for model concepts" />
+    <MESSAGE value="Implemented actor for siren" />
+    <MESSAGE value="Added AlarmControlUnit to ccordinate actors" />
+    <MESSAGE value="Implemented actors for keypad and sensors" />
+    <MESSAGE value="Implemented SmartHomeSystem to create and coordinate all the other actors" />
+    <MESSAGE value="Created Main" />
+    <MESSAGE value="Added test with Junit for all the possible situations" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added test with Junit for all the possible situations" />
+  </component>
+</project>
