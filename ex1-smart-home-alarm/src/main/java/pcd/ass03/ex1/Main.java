@@ -13,13 +13,30 @@ import java.util.Set;
 public class Main {
 
     private static final String DEFAULT_PIN = "1234";
-    private static final long DEFAULT_EXIT_DELAY_SEC = 5;
-    private static final long DEFAULT_ENTRY_DELAY_SEC = 5;
+    private static final long DEFAULT_EXIT_DELAY_SEC = 10;
+    private static final long DEFAULT_ENTRY_DELAY_SEC = 30;
 
     public static void main(String[] args) {
         String pin = args.length >= 1 ? args[0] : DEFAULT_PIN;
-        Duration exitDelay = Duration.ofSeconds(args.length >= 2 ? Long.parseLong(args[1]) : DEFAULT_EXIT_DELAY_SEC);
-        Duration entryDelay = Duration.ofSeconds(args.length >= 3 ? Long.parseLong(args[2]) : DEFAULT_ENTRY_DELAY_SEC);
+        long exitSec = DEFAULT_EXIT_DELAY_SEC;
+        long entrySec = DEFAULT_ENTRY_DELAY_SEC;
+        try {
+            if (args.length >= 2) {
+                exitSec = Long.parseLong(args[1]);
+            }
+            if (args.length >= 3) {
+                entrySec = Long.parseLong(args[2]);
+            }
+        } catch (NumberFormatException e) {
+            System.err.println("Error: exitDelaySec and entryDelaySec must be valid integers.");
+            return;
+        }
+        if (exitSec < 0 || entrySec < 0) {
+            System.err.println("Error: exitDelaySec and entryDelaySec must be non-negative.");
+            return;
+        }
+        Duration exitDelay = Duration.ofSeconds(exitSec);
+        Duration entryDelay = Duration.ofSeconds(entrySec);
         ActorSystem<SmartHomeSystem.Command> system = ActorSystem.create(
                 SmartHomeSystem.create(pin, exitDelay, entryDelay),
                 "smart-home-alarm-system"
@@ -109,11 +126,9 @@ public class Main {
     }
 
     private static void printBanner(String pin, Duration exitDelay, Duration entryDelay) {
-        System.out.println("====================================================");
         System.out.println("  SMART HOME ALARM SYSTEM (Apache Pekko Typed)");
         System.out.println("  PIN: " + pin + " | Exit Delay: " + exitDelay.toSeconds()
                 + "s | Entry Delay: " + entryDelay.toSeconds() + "s");
-        System.out.println("====================================================");
     }
 
     private static void printHelp() {
